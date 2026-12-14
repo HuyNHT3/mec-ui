@@ -1,0 +1,8 @@
+{
+  "name": "mec-ui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/schedule-utils.test.mjs"
+  }
+}
