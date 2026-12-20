@@ -157,5 +157,14 @@
       { "ngay": "T2", "ngay_thang": "21/12", "gio": "7.30 PM - 9.30 PM" },
       { "ngay": "T7", "ngay_thang": "26/12", "gio": "7.00 PM - 9.00 PM" }
     ]
+  },
+  "Huy": {
+    "NgọcIT": [
+      { "ngay": "T3", "ngay_thang": "22/12", "gio": "6.00 PM - 8.00 PM" },
+      { "ngay": "T4", "ngay_thang": "23/12", "gio": "6.00 PM - 8.00 PM" }
+    ],
+    "Hân": [
+      { "ngay": "T7", "ngay_thang": "26/12", "gio": "5.00 PM - 7.00 PM" }
+    ]
   }
 }
