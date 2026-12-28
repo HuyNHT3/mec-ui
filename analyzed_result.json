@@ -1,170 +1,138 @@
 {
   "Thế Bảo": {
-    "Lam": [
-      { "ngay": "T2", "ngay_thang": "21/12", "gio": "3.15 PM - 5.15 PM" },
-      { "ngay": "T4", "ngay_thang": "23/12", "gio": "2.00 PM - 4.00 PM" },
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "2.00 PM - 4.00 PM" }
-    ],
-    "Tony": [
-      { "ngay": "T2", "ngay_thang": "21/12", "gio": "7.30 AM - 9.30 AM" },
-      { "ngay": "T4", "ngay_thang": "23/12", "gio": "7.30 AM - 9.30 AM" }
-    ],
     "Thượng Nguyên": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "6.00 PM - 8.00 PM" },
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "6.00 PM - 8.00 PM" }
-    ],
-    "Thu Phương": [
-      { "ngay": "T4", "ngay_thang": "23/12", "gio": "4.00 PM - 6.00 PM" },
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "4.00 PM - 6.00 PM" },
-      { "ngay": "T6", "ngay_thang": "25/12", "gio": "4.00 PM - 6.00 PM" }
-    ],
-    "Thảo": [
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "9.00 AM - 11.00 AM" },
-      { "ngay": "T6", "ngay_thang": "25/12", "gio": "9.00 AM - 11.00 AM" }
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "6.00 PM - 8.00 PM" },
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "7.00 AM - 9.00 AM" }
     ],
     "Khoa": [
-      { "ngay": "T2", "ngay_thang": "21/12", "gio": "9.30 AM - 11.30 AM" },
-      { "ngay": "T6", "ngay_thang": "25/12", "gio": "2.00 PM - 4.00 PM" }
+      { "ngay": "T2", "ngay_thang": "28/12", "gio": "9.30 AM - 11.30 AM" },
+      { "ngay": "T4", "ngay_thang": "30/12", "gio": "9.30 AM - 11.30 AM" }
+    ],
+    "Thu Phương": [
+      { "ngay": "T2", "ngay_thang": "28/12", "gio": "4.00 PM - 6.00 PM" },
+      { "ngay": "T4", "ngay_thang": "30/12", "gio": "4.00 PM - 6.00 PM" },
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "4.00 PM - 6.00 PM" }
+    ],
+    "Lam": [
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "2.00 PM - 4.00 PM" },
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "2.00 PM - 4.00 PM" }
+    ],
+    "Tony": [
+      { "ngay": "T2", "ngay_thang": "28/12", "gio": "7.30 AM - 9.30 AM" },
+      { "ngay": "T4", "ngay_thang": "30/12", "gio": "7.30 AM - 9.30 AM" }
     ],
     "Vỹ + Nguyên": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "8.00 AM - 10.00 AM" },
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "8.00 AM - 10.00 AM" }
-    ],
-    "Mỹ Nhân + Như Ngọc": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "2.00 PM - 4.00 PM" },
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "2.00 PM - 4.00 PM" }
-    ],
-    "Bạch": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "8.30 PM - 10.00 PM", "ghi_chu": "ca 2h" }
-    ]
-  },
-  "Xuân Đào": {
-    "Boris": [
-      { "ngay": "T2", "ngay_thang": "21/12", "gio": "6.00 PM - 8.00 PM" },
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "6.00 PM - 8.00 PM" },
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "8.30 AM - 10.30 AM", "ghi_chu": "bù T5: 17/12" }
-    ],
-    "Gạo": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "3.30 PM - 5.00 PM" },
-      { "ngay": "T6", "ngay_thang": "25/12", "gio": "3.30 PM - 5.00 PM" }
-    ],
-    "Kevin": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "6.00 PM - 8.00 PM" },
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "6.00 PM - 8.00 PM" }
+      { "ngay": "T4", "ngay_thang": "30/12", "gio": "6.30 PM - 8.30 PM" },
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "6.30 PM - 8.30 PM" }
     ],
     "Thảo": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "9.00 AM - 11.00 AM" },
-      { "ngay": "T4", "ngay_thang": "23/12", "gio": "9.00 AM - 11.00 AM" }
+      { "ngay": "T2", "ngay_thang": "28/12", "gio": "7.00 AM - 9.00 AM", "ghi_chu": "assigning tasks" },
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "9.00 AM - 11.00 AM" }
     ],
-    "Thảo Vy": [
-      { "ngay": "T4", "ngay_thang": "23/12", "gio": "6.00 PM - 8.00 PM" },
-      { "ngay": "T6", "ngay_thang": "25/12", "gio": "6.00 PM - 8.00 PM", "ghi_chu": "bản 07:11/10:08; bản gửi lại 18:51 không có T6" }
+    "Bạch": [
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "8.30 PM - 10.00 PM", "ghi_chu": "ca 2h" }
     ],
-    "Triệu": [
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "2.00 PM - 4.00 PM", "ghi_chu": "bù lễ" },
-      { "ngay": "CN", "ngay_thang": "27/12", "gio": "10.00 AM - 12.00 PM" }
+    "Mỹ Nhân + Như Ngọc": [
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "8.00 AM - 10.00 AM" },
+      { "ngay": "T4", "ngay_thang": "30/12", "gio": "2.00 PM - 4.00 PM" }
     ]
   },
   "Kiều Tiên": {
     "Thiên Đăng": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "6.30 PM - 8.30 PM" },
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "6.30 PM - 8.30 PM" }
-    ]
-  },
-  "Lê Tài Lộc": {
-    "Thiên Đăng": [
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "1.00 PM - 3.00 PM" },
-      { "ngay": "CN", "ngay_thang": "27/12", "gio": "1.00 PM - 3.00 PM" }
-    ]
-  },
-  "Bích Ngọc": {
-    "Mon": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "6.00 PM - 8.00 PM" },
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "6.00 PM - 8.00 PM" }
+      { "ngay": "T2", "ngay_thang": "28/12", "gio": "6.00 PM - 8.00 PM" },
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "6.00 PM - 8.00 PM" }
     ],
-    "Nghị": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "8.00 AM - 10.00 AM" },
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "8.00 AM - 10.00 AM" },
-      { "ngay": "T6", "ngay_thang": "25/12", "gio": "8.00 AM - 10.00 AM" },
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "8.00 AM - 10.00 AM" }
-    ],
-    "Thảo Ngọc": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "3.00 PM - 5.00 PM" }
-    ],
-    "Triệu": [
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "10.00 AM - 12.00 PM" }
-    ],
-    "Minh Anh": [
-      { "ngay": "T4", "ngay_thang": "23/12", "gio": "7.30 PM - 9.30 PM" },
-      { "ngay": "CN", "ngay_thang": "27/12", "gio": "4.00 PM - 6.00 PM" }
+    "Gạo": [
+      { "ngay": "T4", "ngay_thang": "30/12", "gio": "9.00 AM - 10.30 AM", "ghi_chu": "Cover Ms. Đào" }
     ]
   },
   "Phương Hồng": {
     "Bảo Thy": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "6.00 PM - 8.00 PM" },
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "6.00 PM - 8.00 PM" },
-      { "ngay": "CN", "ngay_thang": "27/12", "gio": "1.30 PM - 3.30 PM" }
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "6.00 PM - 8.00 PM" },
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "6.00 PM - 8.00 PM" },
+      { "ngay": "CN", "ngay_thang": "03/01", "gio": "1.30 PM - 3.30 PM" }
     ],
     "Đan": [
-      { "ngay": "T6", "ngay_thang": "25/12", "gio": "5.00 PM - 9.00 PM", "ghi_chu": "ca đôi" },
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "10.30 AM - 2.30 PM", "ghi_chu": "ca đôi - bù lịch cũ" }
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "1.00 PM - 5.00 PM", "hinh_thuc": "online" }
     ],
-    "Linh Chi": [
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "2.30 PM - 4.30 PM", "hinh_thuc": "online", "ghi_chu": "bù lễ 3/1" },
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "3.00 PM - 5.00 PM" },
-      { "ngay": "CN", "ngay_thang": "27/12", "gio": "3.30 PM - 5.30 PM" }
+    "Gạo": [
+      { "ngay": "T2", "ngay_thang": "28/12", "gio": "2.00 PM - 3.30 PM", "ghi_chu": "cover Ms. Đào" }
+    ]
+  },
+  "Lê Tài Lộc": {
+    "Thiên Đăng": [
+      { "ngay": "T6", "ngay_thang": "01/01", "gio": "1.00 PM - 3.00 PM" },
+      { "ngay": "T7", "ngay_thang": "02/01", "gio": "1.00 PM - 3.00 PM" }
+    ],
+    "Boris": [
+      { "ngay": "T2", "ngay_thang": "28/12", "gio": "6.00 PM - 8.00 PM", "ghi_chu": "Cover Ms. Đào" }
+    ]
+  },
+  "Xuân Đào": {
+    "Boris": [
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "6.00 PM - 8.00 PM" }
+    ],
+    "Thảo": [
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "9.00 AM - 11.00 AM" },
+      { "ngay": "T4", "ngay_thang": "30/12", "gio": "7.00 AM - 9.00 AM" }
+    ],
+    "Thảo Vy": [
+      { "ngay": "T4", "ngay_thang": "30/12", "gio": "6.00 PM - 8.00 PM" }
     ]
   },
   "Phan Minh Thành": {
     "Đan": [
-      { "ngay": "T6", "ngay_thang": "25/12", "gio": "11.00 AM - 3.00 PM", "ghi_chu": "ca đôi" }
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "4.00 PM - 8.00 PM", "hinh_thuc": "online", "ghi_chu": "ca đôi" }
     ],
     "Lam": [
-      { "ngay": "T4", "ngay_thang": "23/12", "gio": "7.00 PM - 9.00 PM" },
-      { "ngay": "T6", "ngay_thang": "25/12", "gio": "3.00 PM - 5.00 PM", "hinh_thuc": "online", "ghi_chu": "bù nghỉ Tết" },
-      { "ngay": "CN", "ngay_thang": "27/12", "gio": "3.00 PM - 5.00 PM" }
-    ],
-    "Nguyên": [
-      { "ngay": "T4", "ngay_thang": "23/12", "gio": "7.30 AM - 9.30 AM", "ghi_chu": "bù nghỉ Tết" },
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "6.00 PM - 8.00 PM" }
+      { "ngay": "T4", "ngay_thang": "30/12", "gio": "7.00 PM - 9.00 PM" },
+      { "ngay": "CN", "ngay_thang": "03/01", "gio": "3.00 PM - 5.00 PM" }
     ],
     "Phương": [
-      { "ngay": "T2", "ngay_thang": "21/12", "gio": "7.30 AM - 9.30 AM" },
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "7.30 AM - 9.30 AM" },
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "7.30 AM - 9.30 AM" }
+      { "ngay": "T2", "ngay_thang": "28/12", "gio": "7.30 AM - 9.30 AM" },
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "7.30 AM - 9.30 AM" },
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "7.30 AM - 9.30 AM" }
     ],
     "Thảo Ngọc": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "7.00 PM - 9.00 PM" },
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "7.00 PM - 9.00 PM" }
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "2.00 PM - 4.00 PM" },
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "7.00 PM - 9.00 PM" }
+    ]
+  },
+  "Bích Ngọc": {
+    "Minh Anh": [
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "2.00 PM - 4.00 PM", "ghi_chu": "Ngày đã sửa theo ghi chú gốc (31/1 thành 31/12)" },
+      { "ngay": "T7", "ngay_thang": "02/01", "gio": "5.00 PM - 7.00 PM" }
     ],
-    "Thảo Vy": [
-      { "ngay": "CN", "ngay_thang": "27/12", "gio": "6.00 PM - 8.00 PM" }
+    "Nghị": [
+      { "ngay": "T2", "ngay_thang": "28/12", "gio": "4.00 PM - 6.00 PM", "ghi_chu": "Ngày đã sửa theo ghi chú gốc (28/1 thành 28/12)" }
+    ],
+    "Mon": [
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "6.00 PM - 8.00 PM" },
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "6.00 PM - 8.00 PM" }
+    ],
+    "Văn Triệu": [
+      { "ngay": "T7", "ngay_thang": "02/01", "gio": "10.00 AM - 12.00 PM" }
+    ],
+    "Thảo Ngọc": [
+      { "ngay": "T7", "ngay_thang": "02/01", "gio": "7.00 PM - 9.00 PM" }
     ]
   },
   "Đăng": {
-    "Mỹ Nhân - Như Ngọc": [
-      { "ngay": "T2", "ngay_thang": "21/12", "gio": "8.00 AM - 10.00 AM" },
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "6.00 PM - 8.00 PM" }
+    "Mỹ Nhân, Như Ngọc": [
+      { "ngay": "T2", "ngay_thang": "28/12", "gio": "8.00 AM - 10.00 AM" },
+      { "ngay": "T4", "ngay_thang": "30/12", "gio": "7.00 AM - 9.00 AM" }
     ],
     "Andy": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "3.00 PM - 5.00 PM" },
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "3.00 PM - 5.00 PM" }
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "3.00 PM - 5.00 PM" },
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "3.00 PM - 5.00 PM" }
     ],
     "Vy": [
-      { "ngay": "T5", "ngay_thang": "24/12", "gio": "6.00 PM - 8.00 PM" }
+      { "ngay": "T5", "ngay_thang": "31/12", "gio": "6.00 PM - 8.00 PM" }
     ],
     "Minh Anh": [
-      { "ngay": "T2", "ngay_thang": "21/12", "gio": "7.30 PM - 9.30 PM" },
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "7.00 PM - 9.00 PM" }
-    ]
-  },
-  "Huy": {
-    "NgọcIT": [
-      { "ngay": "T3", "ngay_thang": "22/12", "gio": "6.00 PM - 8.00 PM" },
-      { "ngay": "T4", "ngay_thang": "23/12", "gio": "6.00 PM - 8.00 PM" }
-    ],
-    "Hân": [
-      { "ngay": "T7", "ngay_thang": "26/12", "gio": "5.00 PM - 7.00 PM" }
+      { "ngay": "T2", "ngay_thang": "28/12", "gio": "7.30 PM - 9.30 PM" },
+      { "ngay": "T3", "ngay_thang": "29/12", "gio": "2.00 PM - 4.00 PM", "ghi_chu": "bù" },
+      { "ngay": "T7", "ngay_thang": "02/01", "gio": "7.00 PM - 8.00 PM" }
     ]
   }
 }
